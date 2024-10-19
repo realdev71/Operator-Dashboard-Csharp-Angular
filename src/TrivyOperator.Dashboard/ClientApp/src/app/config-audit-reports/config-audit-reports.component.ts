@@ -4,7 +4,6 @@ import { GenericMasterDetailComponent } from '../generic-master-detail/generic-m
 import { ConfigAuditReportService } from '../../api/services/config-audit-report.service'
 import { SeverityHelperService } from '../services/severity-helper.service';
 import { ConfigAuditReportDto } from '../../api/models/config-audit-report-dto'
-import { ConfigAuditReportDetailDto } from '../../api/models/config-audit-report-detail-dto';
 import { GetConfigAuditReportDtos$Params } from '../../api/fn/config-audit-report/get-config-audit-report-dtos';
 import { SeverityDto } from '../../api/models/severity-dto';
 import { TrivyFilterData, TrivyTableColumn, TrivyTableOptions } from '../trivy-table/trivy-table.types';
