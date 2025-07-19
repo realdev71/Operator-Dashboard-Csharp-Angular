@@ -2,15 +2,6 @@ import { TrivyTableColumn } from '../../ui-elements/trivy-table/trivy-table.type
 
 export const rbacAssessmentReportColumns: readonly TrivyTableColumn[] = [
   {
-    field: 'resourceNamespace',
-    header: 'NS',
-    isFilterable: true,
-    isSortable: true,
-    multiSelectType: 'namespaces',
-    style: 'width: 130px; max-width: 130px;',
-    renderType: 'standard',
-  },
-  {
     field: 'resourceName',
     header: 'Name',
     isFilterable: true,
@@ -119,15 +110,6 @@ export const rbacAssessmentReportDetailColumns: readonly TrivyTableColumn[] = [
 ];
 
 export const rbacAssessmentReportDenormalizedColumns: readonly TrivyTableColumn[] = [
-  {
-    field: 'resourceNamespace',
-    header: 'NS',
-    isFilterable: true,
-    isSortable: true,
-    multiSelectType: 'namespaces',
-    style: 'width: 130px; max-width: 130px;',
-    renderType: 'standard',
-  },
   {
     field: 'resourceName',
     header: 'Name',
